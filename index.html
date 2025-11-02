@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Sidebar Navigation</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="nav-wrapper">
+    <nav class="vertical-nav" id="verticalNav">
+      <div class="nav-modules">
+        <div class="module-buttons">
+          <button class="module-btn active" data-module="dashboard" aria-label="Dashboard">
+            <span class="fa-icon">&#xf0db;</span>
+          </button>
+          <button class="module-btn" data-module="tasks" aria-label="Tasks">
+            <span class="fa-icon">&#xf0ae;</span>
+          </button>
+          <button class="module-btn" data-module="messages" aria-label="Messages">
+            <span class="fa-icon">&#xf0e0;</span>
+          </button>
+        </div>
+        <div class="bottom-controls">
+          <button class="control-btn" id="themeBtn" aria-label="Toggle theme">
+            <span class="fa-icon">&#xf185;</span>
+          </button>
+          <button class="control-btn" id="settingsBtn" aria-label="Settings">
+            <span class="fa-icon">&#xf013;</span>
+          </button>
+          <button class="control-btn" id="userBtn" aria-label="User profile">
+            <span class="fa-icon">&#xf007;</span>
+          </button>
+        </div>
+      </div>
+      <div class="nav-categories">
+        <button class="expand-btn" id="expandBtn" aria-label="Open panel">
+          <span class="fa-icon">&#xf054;</span>
+        </button>
+        <div class="category-large" id="categoryLarge"></div>
+        <div class="category-small" id="categorySmall"></div>
+      </div>
+      <aside class="side-panel" id="sidePanel">
+        <!-- Panel content inserted dynamically -->
+      </aside>
+    </nav>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
